@@ -1,0 +1,18 @@
+[workspace]
+
+[package]
+name = "color-lsp-server"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "A minimal LSP server that detects color codes and provides textDocument/documentColor support."
+
+[[bin]]
+name = "color-lsp-server"
+path = "src/main.rs"
+
+[dependencies]
+lsp-server = "0.7"
+lsp-types = "0.97"
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }

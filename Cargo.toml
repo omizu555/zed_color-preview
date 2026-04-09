@@ -1,0 +1,15 @@
+[workspace]
+
+[package]
+name = "zed_color_preview"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Zed extension that provides inline color preview via a bundled LSP server."
+
+[lib]
+path = "src/color_preview.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7.0"

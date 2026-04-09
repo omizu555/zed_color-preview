@@ -1,0 +1,38 @@
+/* === Color Preview Extension Test File === */
+
+/* Hex Colors */
+.hex3 { color: #F00; }
+.hex6 { color: #FF0000; }
+.hex4 { color: #F00A; }
+.hex8 { color: #FF000080; }
+.mixed { background: #1a2b3c; border-color: #AABBCC; }
+
+/* RGB Colors */
+.rgb { color: rgb(255, 0, 0); }
+.rgb-spaces { color: rgb(0 128 255); }
+.rgb-percent { color: rgb(100%, 50%, 0%); }
+
+/* RGBA Colors */
+.rgba { color: rgba(255, 0, 0, 0.5); }
+.rgba-percent { color: rgba(0, 255, 0, 50%); }
+.rgb-with-alpha { color: rgb(0 0 255 / 0.8); }
+
+/* HSL Colors */
+.hsl { color: hsl(0, 100%, 50%); }
+.hsl-blue { color: hsl(240, 100%, 50%); }
+.hsl-green { color: hsl(120, 100%, 50%); }
+
+/* HSLA Colors */
+.hsla { color: hsla(0, 100%, 50%, 0.5); }
+.hsl-with-alpha { color: hsl(180 50% 50% / 0.7); }
+
+/* CSS Named Colors */
+.named-red { color: red; }
+.named-blue { color: blue; }
+.named-green { color: green; }
+.named-coral { color: coral; }
+.named-gold { color: gold; }
+.named-purple { background-color: rebeccapurple; }
+
+/* Multiple colors on one line */
+.gradient { background: linear-gradient(#FF0000, rgb(0, 255, 0), hsl(240, 100%, 50%)); }
